@@ -464,10 +464,13 @@ button{font:inherit;cursor:pointer;background:none;border:none;color:inherit}
   .hero__stats{grid-template-columns:repeat(2,auto);gap:1.4rem}
   .work-grid{grid-template-columns:1fr}
   .services-grid{grid-template-columns:1fr}
+}
 
+/* Tablet & phone: hamburger menu instead of inline links */
+@media (max-width:900px){
   .nav__burger{display:flex;margin-left:auto}
   .nav__links{
-    position:fixed;inset:0;top:64px;
+    position:fixed;inset:0;top:60px;
     background:rgba(10,10,15,.97);backdrop-filter:blur(16px);
     flex-direction:column;justify-content:flex-start;padding-top:3rem;gap:1.8rem;
     transform:translateY(-110%);transition:transform .4s ease;
