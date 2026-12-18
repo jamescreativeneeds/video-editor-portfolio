@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex Rivers — Freelance Video Editor</title>
+<meta name="description" content="Freelance video editor crafting cinematic stories for brands, artists and filmmakers. Editing, motion graphics, color grading and sound design.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎬%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner container">
+    <a href="#top" class="nav__logo">
+      <span class="nav__logo-mark">▶</span>
+      ALEX<span class="accent">RIVERS</span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact" class="nav__cta">Start a project <span>→</span></a>
+    </nav>
+    <div class="nav__timecode mono" id="timecode" aria-hidden="true">00:00:00:00</div>
+    <button class="nav__burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <p class="hero__badge reveal"><span class="rec-dot"></span> Available for freelance work</p>
+        <h1 class="hero__title reveal">
+          Raw footage in.<br>
+          <span class="gradient-text">Unforgettable stories</span> out.
+        </h1>
+        <p class="hero__sub reveal">
+          I'm Alex — a freelance video editor with 8+ years of experience turning
+          hours of footage into cuts that move people. Commercials, music videos,
+          documentaries and social content.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#work" class="btn btn--primary">▶&nbsp; Watch my work</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+        <dl class="hero__stats reveal">
+          <div><dt class="mono"><span class="count" data-count="120">0</span>+</dt><dd>Projects delivered</dd></div>
+          <div><dt class="mono"><span class="count" data-count="8">0</span>yrs</dt><dd>Experience</dd></div>
+          <div><dt class="mono"><span class="count" data-count="40">0</span>+</dt><dd>Happy clients</dd></div>
+          <div><dt class="mono"><span class="count" data-count="12">0</span>M+</dt><dd>Views generated</dd></div>
+        </dl>
+      </div>
+
+      <!-- Fake editing timeline -->
+      <div class="hero__timeline reveal" aria-hidden="true">
+        <div class="timeline">
+          <div class="timeline__topbar">
+            <span class="timeline__dots"><i></i><i></i><i></i></span>
+            <span class="timeline__name mono">FINAL_CUT_v7.prproj</span>
+            <span class="timeline__render mono">RENDERING… 98%</span>
+          </div>
+          <div class="timeline__ruler mono">
+            <span>00:00</span><span>00:30</span><span>01:00</span><span>01:30</span><span>02:00</span>
+          </div>
+          <div class="timeline__tracks">
+            <div class="track track--v2">
+              <span class="clip clip--title">TITLE</span>
+              <span class="clip clip--lower">LOWER&nbsp;THIRD</span>
+            </div>
+            <div class="track track--v1">
+              <span class="clip clip--a">INTRO</span>
+              <span class="clip clip--b">INTERVIEW</span>
+              <span class="clip clip--c">B-ROLL</span>
+              <span class="clip clip--d">MONTAGE</span>
+              <span class="clip clip--e">OUTRO</span>
+            </div>
+            <div class="track track--a1">
+              <div class="waveform" id="waveform"></div>
+            </div>
+          </div>
+          <div class="playhead" id="playhead"><i></i></div>
+        </div>
+        <div class="hero__timeline-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TOOLS MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Premiere Pro</span><i>✦</i><span>After Effects</span><i>✦</i><span>DaVinci Resolve</span><i>✦</i><span>Final Cut Pro</span><i>✦</i><span>Audition</span><i>✦</i><span>Photoshop</span><i>✦</i><span>Cinema 4D</span><i>✦</i>
+      <span>Premiere Pro</span><i>✦</i><span>After Effects</span><i>✦</i><span>DaVinci Resolve</span><i>✦</i><span>Final Cut Pro</span><i>✦</i><span>Audition</span><i>✦</i><span>Photoshop</span><i>✦</i><span>Cinema 4D</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ============ WORK ============ -->
+  <section class="section" id="work">
+    <div class="container">
+      <p class="section__kicker mono reveal">// SELECTED WORK</p>
+      <h2 class="section__title reveal">Cuts that <span class="gradient-text">hit different</span></h2>
+
+      <div class="filters reveal" role="tablist">
+        <button class="filter is-active" data-filter="all">All</button>
+        <button class="filter" data-filter="music">Music Video</button>
+        <button class="filter" data-filter="commercial">Commercial</button>
+        <button class="filter" data-filter="documentary">Documentary</button>
+        <button class="filter" data-filter="social">Social</button>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+        <article class="work-card reveal" data-category="music">
+          <div class="work-card__poster poster-1">
+            <span class="work-card__play">▶</span>
+            <span class="work-card__duration mono">03:47</span>
+          </div>
+          <div class="work-card__meta">
+            <h3>Midnight Drive</h3>
+            <p class="mono">MUSIC VIDEO — NOVA KAY</p>
+            <p class="work-card__views">1.2M views</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-category="commercial">
+          <div class="work-card__poster poster-2">
+            <span class="work-card__play">▶</span>
+            <span class="work-card__duration mono">01:30</span>
+          </div>
+          <div class="work-card__meta">
+            <h3>Volta — Brand Film</h3>
+            <p class="mono">COMMERCIAL — VOLTA ENERGY</p>
+            <p class="work-card__views">840K views</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-category="documentary">
+          <div class="work-card__poster poster-3">
+            <span class="work-card__play">▶</span>
+            <span class="work-card__duration mono">12:04</span>
+          </div>
+          <div class="work-card__meta">
+            <h3>The Last Lighthouse</h3>
+            <p class="mono">DOCUMENTARY — SHORT</p>
+            <p class="work-card__views">Festival selection</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-category="social">
+          <div class="work-card__poster poster-4">
+            <span class="work-card__play">▶</span>
+            <span class="work-card__duration mono">00:45</span>
+          </div>
+          <div class="work-card__meta">
+            <h3>30 Days of Summer</h3>
+            <p class="mono">SOCIAL — INSTAGRAM SERIES</p>
+            <p class="work-card__views">3.4M views</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-category="music">
+          <div class="work-card__poster poster-5">
+            <span class="work-card__play">▶</span>
+            <span class="work-card__duration mono">04:12</span>
+          </div>
+          <div class="work-card__meta">
+            <h3>Neon Pulse</h3>
+            <p class="mono">MUSIC VIDEO — HEXA</p>
+            <p class="work-card__views">670K views</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal" data-category="commercial">
+          <div class="work-card__poster poster-6">
+            <span class="work-card__play">▶</span>
+            <span class="work-card__duration mono">02:15</span>
+          </div>
+          <div class="work-card__meta">
+            <h3>Atlas Gear Launch</h3>
+            <p class="mono">COMMERCIAL — PRODUCT FILM</p>
+            <p class="work-card__views">520K views</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section section--alt" id="services">
+    <div class="container">
+      <p class="section__kicker mono reveal">// SERVICES</p>
+      <h2 class="section__title reveal">Everything between <span class="gradient-text">"cut" and "cinema"</span></h2>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 9h20M7 5v4M17 5v4M2 15h20M7 15v4M17 15v4"/></svg>
+          </div>
+          <h3>Video Editing</h3>
+          <p>Story-first editing for commercials, interviews, docs and YouTube. Tight pacing, clean cuts, killer rhythm.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="4"/></svg>
+          </div>
+          <h3>Motion Graphics</h3>
+          <p>Animated titles, lower thirds, logo stings and kinetic typography that make every frame feel designed.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18M12 3v18M3.5 7.5h17M3.5 16.5h17"/></svg>
+          </div>
+          <h3>Color Grading</h3>
+          <p>From subtle correction to full cinematic looks — shot in DaVinci Resolve, tuned to your brand's mood.</p>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>
+          </div>
+          <h3>Sound Design</h3>
+          <p>Clean dialogue, music sync, SFX layers and mixes that land — because 50% of video is audio.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT / PROCESS ============ -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about__copy">
+        <p class="section__kicker mono reveal">// ABOUT</p>
+        <h2 class="section__title reveal">Hey, I'm Alex. <span class="gradient-text">I live in the timeline.</span></h2>
+        <p class="reveal">What started as cutting skate videos in my bedroom turned into a career editing for brands, musicians and filmmakers across 14 countries. I obsess over pacing, love a good whip-pan, and believe every project has a hidden story waiting to be cut.</p>
+        <p class="reveal">No bloated agencies, no telephone game. You talk directly to the person cutting your footage — and you'll always know where your project is.</p>
+        <a href="#contact" class="btn btn--primary reveal">Let's work together →</a>
+      </div>
+      <div class="about__process">
+        <h3 class="mono reveal">// HOW WE'LL WORK</h3>
+        <ol class="process">
+          <li class="reveal"><span class="process__num mono">01</span><div><h4>Brief &amp; footage drop</h4><p>You share the vision and the raw files. I map out a structure and schedule.</p></div></li>
+          <li class="reveal"><span class="process__num mono">02</span><div><h4>Rough cut</h4><p>First assembly within days — story and pacing locked before any polish.</p></div></li>
+          <li class="reveal"><span class="process__num mono">03</span><div><h4>Refine together</h4><p>Two revision rounds. You comment frame-accurately, I iterate fast.</p></div></li>
+          <li class="reveal"><span class="process__num mono">04</span><div><h4>Delivery</h4><p>Masters and cutdowns in every format you need. Social-ready, YouTube-ready, broadcast-ready.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section section--alt" id="testimonials">
+    <div class="container">
+      <p class="section__kicker mono reveal">// KIND WORDS</p>
+      <h2 class="section__title reveal">Clients on <span class="gradient-text">the record</span></h2>
+      <div class="quotes">
+        <figure class="quote reveal">
+          <blockquote>"Alex took 40 hours of interview footage and found a story none of us saw. The final film blew away our board."</blockquote>
+          <figcaption><strong>Maya Chen</strong><span class="mono">PRODUCER, VOLTA ENERGY</span></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>"The edit hits exactly on the beat — every single time. My streams doubled after the video dropped."</blockquote>
+          <figcaption><strong>Nova Kay</strong><span class="mono">ARTIST</span></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>"Fast, frame-accurate feedback and zero drama. Already booked the next three projects."</blockquote>
+          <figcaption><strong>Daniel Okafor</strong><span class="mono">CREATIVE DIRECTOR, ATLAS</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING ============ -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <p class="section__kicker mono reveal">// PRICING</p>
+      <h2 class="section__title reveal">Simple rates, <span class="gradient-text">no surprises</span></h2>
+      <div class="pricing">
+        <article class="price-card reveal">
+          <h3>Single Video</h3>
+          <p class="price-card__amount mono">$450<span>/video</span></p>
+          <ul>
+            <li>Up to 3 minutes final length</li>
+            <li>2 revision rounds</li>
+            <li>Color correction + sound clean-up</li>
+            <li>5-day turnaround</li>
+          </ul>
+          <a href="#contact" class="btn btn--ghost">Choose Single</a>
+        </article>
+        <article class="price-card price-card--featured reveal">
+          <p class="price-card__tag mono">★ MOST POPULAR</p>
+          <h3>Content Pack</h3>
+          <p class="price-card__amount mono">$1,150<span>/pack</span></p>
+          <ul>
+            <li>4 videos up to 60 seconds</li>
+            <li>Motion graphics &amp; titles</li>
+            <li>Vertical + horizontal cutdowns</li>
+            <li>Priority turnaround</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary">Choose Pack</a>
+        </article>
+        <article class="price-card reveal">
+          <h3>Monthly Retainer</h3>
+          <p class="price-card__amount mono">$2,400<span>/month</span></p>
+          <ul>
+            <li>Up to 8 videos / month</li>
+            <li>Dedicated Slack channel</li>
+            <li>Full color grade + sound design</li>
+            <li>Unlimited small revisions</li>
+          </ul>
+          <a href="#contact" class="btn btn--ghost">Let's talk</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section--contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact__copy">
+        <h2 class="section__title reveal">Got footage? <span class="gradient-text">Let's make something worth rewatching.</span></h2>
+        <p class="reveal">Tell me about your project and I'll reply within 24 hours with next steps and a quote. Rush jobs welcome — coffee on me.</p>
+        <ul class="contact__links reveal">
+          <li><a href="mailto:hello@alexrivers.tv" class="mono">hello@alexrivers.tv</a></li>
+          <li class="mono">Response time &lt; 24h · Timezone CET</li>
+        </ul>
+        <div class="contact__social reveal">
+          <a href="#" aria-label="YouTube">▶ YouTube</a>
+          <a href="#" aria-label="Vimeo">Vimeo</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+      <form class="contact__form reveal" id="contactForm" novalidate>
+        <label>Your name<input type="text" name="name" placeholder="Jordan Lee" required></label>
+        <label>Email<input type="email" name="email" placeholder="you@studio.com" required></label>
+        <label>Project type
+          <select name="type">
+            <option>Music video</option>
+            <option>Commercial / brand film</option>
+            <option>Documentary</option>
+            <option>Social content</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Tell me about it<textarea name="message" rows="4" placeholder="Footage amount, deadline, vibe references…"></textarea></label>
+        <button type="submit" class="btn btn--primary btn--full">Send brief ✦</button>
+        <p class="contact__note mono" id="formNote"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#top" class="nav__logo">▶ ALEX<span class="accent">RIVERS</span></a>
+    <p class="mono">© <span id="year"></span> Alex Rivers — Freelance Video Editor</p>
+    <a href="#top" class="footer__top mono">BACK TO TOP ↑</a>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status">✦ Brief received — I'll get back to you within 24h.</div>
+
+<script src="script.js"></script>
+</body>
+</html>
